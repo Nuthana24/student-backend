@@ -6,6 +6,7 @@ import { StudentModule } from './student/student.module';
   imports: [
     TypeOrmModule.forRoot({
       type: 'postgres',
+      url: process.env.DATABASE_URL,
       host: 'localhost',
       port: 5433,
       username: 'postgres',
